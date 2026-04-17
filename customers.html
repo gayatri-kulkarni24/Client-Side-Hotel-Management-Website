@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Customers</title>
+  <link rel="stylesheet" href="css/room_customer_book.css">
+  <link rel="stylesheet" href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+ 
+</head>
+<body>
+<script src="js/auth.js"></script>
+<script>checkAuth();</script>
+
+<header>Customer Records</header>
+
+<div class="navC">
+  <a href="index.html">Home <i class="fa-solid fa-house"></i></a>
+  <a href="bookings.html">Bookings <i class="fa-solid fa-ticket"></i></a>
+  <a href="rooms.html">Rooms <i class="fa-solid fa-house-user"></i></a>
+  <a href="customers.html">Customers <i class="fa-solid fa-users"></i></a>
+  <a href="#" onclick="logout()">Logout <i class="fa-solid fa-lock"></i></a>
+  <a href="register.html" class="reg">Register <i class="fa-solid fa-user-lock"></i></a>
+</div>
+
+
+<div class="container">
+  <h2>Add Customer</h2>
+
+  <input id="c_name" placeholder="Customer Name">
+  <input id="c_phone" placeholder="Phone Number">
+  <button onclick="addCustomer()">Add</button>
+
+  <h2>Customer List</h2>
+  <table>
+    <thead><tr><th>Name</th><th>Phone</th><th>Action</th></tr></thead>
+    <tbody id="customerTable"></tbody>
+  </table>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/customers.js"></script>
+</body>
+</html>
